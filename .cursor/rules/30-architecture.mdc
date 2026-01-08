@@ -1,0 +1,8 @@
+---
+description: Keep architecture clean
+globs: "**/*"
+---
+
+- Keep handlers/controllers/components thin; move logic to services/modules.
+- Centralize validation and mapping; avoid duplicating rules across files.
+- Prefer pure functions for complex transformations.

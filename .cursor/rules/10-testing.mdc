@@ -1,0 +1,9 @@
+---
+description: Testing requirements for critical changes
+globs: "**/*"
+---
+
+- Any new business rule must include unit tests.
+- Any new/changed API must include an integration test or minimal e2e script.
+- Cover: 1 success path + at least 2 failure/edge cases.
+- Keep tests deterministic (no time-dependent flakiness).

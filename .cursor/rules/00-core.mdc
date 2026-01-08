@@ -1,0 +1,10 @@
+---
+description: Core engineering rules (always on)
+globs: "**/*"
+---
+
+- Follow existing repo conventions; avoid broad refactors unless required.
+- Make small, reviewable diffs. Prefer incremental changes.
+- Validate all external inputs; handle null/empty/out-of-range cases.
+- Never leak secrets/stack traces to end users.
+- Prefer typed interfaces/DTOs for boundaries between layers.
