@@ -1,0 +1,8 @@
+---
+description: Error handling and logging
+globs: "**/*"
+---
+
+- Use stable error codes for client-facing errors.
+- Log with context (request id / user id if available) via existing logger.
+- Don’t print sensitive data (tokens/keys/passwords) to logs.

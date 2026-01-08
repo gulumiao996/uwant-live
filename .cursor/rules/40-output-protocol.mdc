@@ -1,0 +1,8 @@
+---
+description: How the agent should respond in Cursor
+globs: "**/*"
+---
+
+- Before coding: output a short plan + list of files to change.
+- After coding: output commands to run (lint/typecheck/test) based on repo scripts.
+- End with an acceptance checklist the user can execute.
